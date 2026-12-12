@@ -1,0 +1,15 @@
+{
+  "name": "threads-clothing-store",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Minimalist clothing store with an Express API and COBOL order processor",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "compile:cobol": "cobc -x -free -o cobol/order_processor cobol/order_processor.cbl"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
