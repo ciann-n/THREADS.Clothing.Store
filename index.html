@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#f5f3ee" />
+  <title>THREADS — Wear Your Everyday</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="announcement">COMPLIMENTARY SHIPPING ON ORDERS OVER ₱2,500</div>
+  <header class="site-header">
+    <a class="logo" href="#">THREADS<span>.</span></a>
+    <nav><a href="#shop">Shop</a><a href="#story">Our story</a></nav>
+    <button class="cart-trigger" id="cart-open" aria-label="Open shopping bag">BAG <span id="cart-count">0</span></button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">THE EVERYDAY COLLECTION / 2026</p>
+        <h1>Less, but<br><em>better.</em></h1>
+        <p class="hero-description">Thoughtful essentials. Easy silhouettes. Pieces you'll reach for, every single day.</p>
+        <a class="dark-button" href="#shop">EXPLORE THE COLLECTION <span>↗</span></a>
+      </div>
+      <div class="hero-image" role="img" aria-label="Minimal neutral everyday fashion"></div>
+      <div class="hero-note">01 — EVERYDAY, REDEFINED</div>
+    </section>
+
+    <section class="shop-section" id="shop">
+      <div class="section-heading">
+        <div><p class="eyebrow">CURATED FOR EVERY DAY</p><h2>Shop the collection</h2></div>
+        <p class="muted">Simple pieces. Endless combinations.</p>
+      </div>
+      <div class="filters" id="filters">
+        <button class="filter active" data-category="All">All pieces</button>
+        <button class="filter" data-category="Shirts">Shirts</button>
+        <button class="filter" data-category="Pants">Pants</button>
+        <button class="filter" data-category="Jackets">Jackets</button>
+        <button class="filter" data-category="Accessories">Accessories</button>
+      </div>
+      <div class="product-grid" id="product-grid"><p class="muted">Loading collection...</p></div>
+    </section>
+
+    <section class="story-section" id="story">
+      <p class="eyebrow">OUR PHILOSOPHY</p>
+      <h2>Good clothes.<br><em>Quiet confidence.</em></h2>
+      <p>THREADS is built around the pieces that make getting dressed feel effortless. Clean forms, wearable colors, and everyday comfort.</p>
+    </section>
+  </main>
+
+  <footer><a class="logo" href="#">THREADS<span>.</span></a><p>EVERYDAY ESSENTIALS, MADE SIMPLE.</p><small>© 2026 THREADS. STUDENT PROJECT.</small></footer>
+
+  <div class="overlay" id="overlay"></div>
+  <aside class="cart-drawer" id="cart-drawer" aria-label="Shopping bag">
+    <div class="drawer-header"><div><p class="eyebrow">YOUR SELECTION</p><h2>Your bag <span id="drawer-count">(0)</span></h2></div><button class="icon-button" id="cart-close" aria-label="Close bag">✕</button></div>
+    <div class="cart-items" id="cart-items"><p class="empty-cart">Your bag is currently empty.</p></div>
+    <div class="checkout-area">
+      <label for="discount-code">DISCOUNT CODE</label>
+      <div class="discount-row"><input id="discount-code" placeholder="Try THREADS10" /><button id="apply-code">APPLY</button></div>
+      <p class="discount-hint" id="discount-hint">Use THREADS10 for 10% off.</p>
+      <div class="summary-line"><span>Subtotal</span><strong id="cart-subtotal">₱0.00</strong></div>
+      <p class="shipping-note">Shipping is calculated by the COBOL order processor.</p>
+      <button class="dark-button checkout-button" id="checkout-button">CHECK OUT <span>↗</span></button>
+      <p class="checkout-message" id="checkout-message" role="status"></p>
+    </div>
+  </aside>
+
+  <div class="modal-backdrop" id="modal-backdrop">
+    <section class="product-modal" role="dialog" aria-modal="true" aria-labelledby="modal-name">
+      <button class="icon-button modal-close" id="modal-close" aria-label="Close">✕</button>
+      <img id="modal-image" src="" alt="" />
+      <div class="modal-info">
+        <p class="eyebrow" id="modal-category"></p>
+        <h2 id="modal-name"></h2>
+        <p class="modal-price" id="modal-price"></p>
+        <p class="modal-description" id="modal-description"></p>
+        <label for="modal-size">SIZE</label><select id="modal-size"></select>
+        <label for="modal-color">COLOR</label><select id="modal-color"></select>
+        <label for="modal-quantity">QUANTITY</label><input id="modal-quantity" type="number" min="1" value="1" />
+        <p class="stock-label" id="modal-stock"></p>
+        <button class="dark-button add-button" id="add-to-bag">ADD TO BAG <span>＋</span></button>
+        <p class="form-message" id="modal-message" role="status"></p>
+      </div>
+    </section>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
